@@ -188,6 +188,8 @@ export function BookingThread({ booking: initialBooking, currentUserId, currentU
 
       const data = await res.json()
       if (!res.ok) {
+        // Price changed under the user: show the new price with the message.
+        if (res.status === 409) await fetchBooking()
         setError(data.error)
       } else {
         await fetchBooking()
@@ -405,7 +407,7 @@ export function BookingThread({ booking: initialBooking, currentUserId, currentU
                   <Button
                     size="sm"
                     variant="secondary"
-                    onClick={() => doAction('confirm_price')}
+                    onClick={() => doAction('confirm_price', { price_tc: booking.agreed_price_tc })}
                     loading={actionLoading === 'confirm_price'}
                     className="w-full mt-2"
                   >
