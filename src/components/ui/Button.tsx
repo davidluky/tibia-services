@@ -36,7 +36,7 @@ export function Button({
     <button
       disabled={disabled || loading}
       className={clsx(
-        'transition-colors inline-flex items-center gap-2 cursor-pointer',
+        'transition-colors inline-flex items-center justify-center gap-2 cursor-pointer',
         'disabled:opacity-50 disabled:cursor-not-allowed',
         variants[variant],
         sizes[size],

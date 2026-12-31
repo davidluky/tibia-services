@@ -13,7 +13,7 @@ import { DEMO_PROFILE_ID_FILTER } from '@/lib/demo-profiles'
 type ServiceiroQueryRow = ServiceiroProfile & { profile: PublicProfile }
 
 export const metadata: Metadata = {
-  title: 'Buscar Serviceiros | Tibia Services',
+  title: 'Buscar Serviceiros',
   description: 'Compare serviceiros de Tibia por vocação, tipo de serviço, disponibilidade, avaliações e verificação.',
 }
 

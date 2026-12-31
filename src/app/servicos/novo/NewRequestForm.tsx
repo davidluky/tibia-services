@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { useLanguage } from '@/lib/language-context'
 import { GAMEPLAY_TYPES } from '@/lib/constants'
+import { SERVICE_REQUEST_APPLICATIONS_ENABLED } from '@/lib/feature-availability'
 import { isValidTC, snapToTC } from '@/lib/utils'
 import { Button } from '@/components/ui/Button'
 import { Input } from '@/components/ui/Input'
@@ -96,7 +97,7 @@ export function NewRequestForm() {
     <div className="max-w-2xl mx-auto px-4 py-8">
       <div className="mb-8">
         <h1 className="text-3xl font-bold text-text-primary">{t('requests_novo_title')}</h1>
-        <p className="text-text-muted mt-2 text-sm">{t('requests_novo_subtitle')}</p>
+        <p className="text-text-muted mt-2 text-sm">{t(SERVICE_REQUEST_APPLICATIONS_ENABLED ? 'requests_novo_subtitle' : 'requests_offers_notice')}</p>
       </div>
 
       <Card className="p-6">

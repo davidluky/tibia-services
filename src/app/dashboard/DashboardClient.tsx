@@ -226,7 +226,7 @@ export function DashboardClient({ profile, serviceiroProfile, userId }: Dashboar
                         : 'border-border text-text-muted hover:border-gold/30'
                     }`}
                   >
-                    {w.label}
+                    {t(`avail_${w.key}`)}
                   </button>
                 ))}
               </div>

@@ -19,7 +19,7 @@ type BookingListRow = Pick<
 }
 
 export const metadata: Metadata = {
-  title: 'Minhas Reservas | Tibia Services',
+  title: 'Minhas Reservas',
   robots: {
     index: false,
     follow: false,

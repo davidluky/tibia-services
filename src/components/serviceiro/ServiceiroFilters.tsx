@@ -43,6 +43,7 @@ export function ServiceiroFilters({ filters, onChange }: FiltersProps) {
       <div>
         <input
           type="text"
+          aria-label={t('filter_search_placeholder')}
           placeholder={t('filter_search_placeholder')}
           value={filters.search}
           onChange={e => onChange({ ...filters, search: e.target.value })}
@@ -51,7 +52,7 @@ export function ServiceiroFilters({ filters, onChange }: FiltersProps) {
       </div>
 
       {/* Registered only */}
-      <label className="flex items-center gap-2 cursor-pointer">
+      <label className="flex min-h-6 items-center gap-2 cursor-pointer">
         <input
           type="checkbox"
           checked={filters.registered_only}
@@ -82,7 +83,7 @@ export function ServiceiroFilters({ filters, onChange }: FiltersProps) {
       {/* Weekdays */}
       <FilterGroup
         title={t('filter_weekday_label')}
-        items={WEEKDAYS.map(w => ({ key: w.key, label: w.label }))}
+        items={WEEKDAYS.map(w => ({ key: w.key, label: t(`avail_${w.key}`) }))}
         selected={filters.weekdays}
         onToggle={key => toggle('weekdays', key)}
         activeStyle="bg-gold/10 text-gold border-gold/30"

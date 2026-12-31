@@ -1,5 +1,5 @@
 export const metadata = {
-  title: 'Termos de Uso — Tibia Services',
+  title: 'Termos de Uso',
 }
 
 export const dynamic = 'force-static'
@@ -45,7 +45,7 @@ export default function TermosPage() {
           <p className="text-sm leading-relaxed">Estes termos podem ser alterados a qualquer momento. O uso contínuo da plataforma após as alterações constitui aceitação dos novos termos.</p>
         </section>
 
-        <p className="text-xs text-text-muted/60 pt-4 border-t border-border">Última atualização: março de 2026</p>
+        <p className="text-xs text-text-muted pt-4 border-t border-border">Última atualização: março de 2026</p>
       </div>
     </div>
   )

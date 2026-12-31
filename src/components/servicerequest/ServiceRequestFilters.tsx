@@ -68,7 +68,7 @@ export function ServiceRequestFilters({ filters, onChange }: Props) {
         </h3>
         <div className="flex flex-col gap-1.5">
           {(['all', 'anytime', 'scheduled'] as const).map(opt => (
-            <label key={opt} className="flex items-center gap-2 cursor-pointer">
+            <label key={opt} className="flex min-h-6 items-center gap-2 cursor-pointer">
               <input
                 type="radio"
                 name="time_preference"
@@ -95,7 +95,7 @@ export function ServiceRequestFilters({ filters, onChange }: Props) {
         </h3>
         <div className="flex flex-col gap-1.5">
           {(['all', 'up500', 'up1000', 'over1000'] as const).map(opt => (
-            <label key={opt} className="flex items-center gap-2 cursor-pointer">
+            <label key={opt} className="flex min-h-6 items-center gap-2 cursor-pointer">
               <input
                 type="radio"
                 name="budget"

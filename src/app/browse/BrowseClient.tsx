@@ -92,7 +92,7 @@ export function BrowseClient({ serviceiros, initialFilters }: BrowseClientProps)
         ⚙ {t('browse_filters_btn')} {filtersOpen ? '▲' : '▼'}
       </button>
 
-      <div className="flex gap-8">
+      <div className="flex flex-col gap-8 md:flex-row">
         <div className={`${filtersOpen ? 'block' : 'hidden'} md:block w-full md:w-64 shrink-0`}>
           <ServiceiroFilters filters={filters} onChange={handleFilterChange} />
         </div>
@@ -101,8 +101,8 @@ export function BrowseClient({ serviceiros, initialFilters }: BrowseClientProps)
           {filtered.length === 0 ? (
             <EmptyState
               icon={QuestIcon}
-              title={t('browse_empty')}
-              description={t('browse_empty_desc')}
+              title={t(serviceiros.length === 0 ? 'browse_catalog_empty' : 'browse_empty')}
+              description={t(serviceiros.length === 0 ? 'browse_catalog_empty_desc' : 'browse_empty_desc')}
               action={hasActiveFilters ? (
                 <button
                   type="button"

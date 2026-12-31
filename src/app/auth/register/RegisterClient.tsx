@@ -23,6 +23,7 @@ export default function RegisterClient() {
   const [password, setPassword] = useState('')
   const [role, setRole] = useState<'customer' | 'serviceiro'>('customer')
   const [error, setError] = useState('')
+  const [checkEmail, setCheckEmail] = useState(false)
   const [loading, setLoading] = useState(false)
   const router = useRouter()
   const supabase = createClient()
@@ -39,7 +40,7 @@ export default function RegisterClient() {
     setLoading(true)
 
     // Pass role and display_name as user_metadata so the DB trigger can use them
-    const { error } = await supabase.auth.signUp({
+    const { data, error } = await supabase.auth.signUp({
       email,
       password,
       options: {
@@ -53,8 +54,14 @@ export default function RegisterClient() {
       return
     }
 
-    // Redirect to home after signup (Supabase may require email confirmation
-    // depending on project settings — disable it in Supabase Auth settings for easier dev)
+    // No session means Supabase is waiting for the email confirmation. Say so
+    // instead of sending the visitor to a home page where they look logged out.
+    if (!data.session) {
+      setCheckEmail(true)
+      setLoading(false)
+      return
+    }
+
     router.push('/')
     router.refresh()
   }
@@ -128,6 +135,12 @@ export default function RegisterClient() {
           {error && (
             <p role="alert" className="text-status-error text-sm bg-status-error/10 border border-status-error/20 rounded-md px-3 py-2">
               {error}
+            </p>
+          )}
+
+          {checkEmail && (
+            <p role="status" className="text-text-primary text-sm bg-gold/10 border border-gold/30 rounded-md px-3 py-2">
+              {t('register_check_email')}
             </p>
           )}
 

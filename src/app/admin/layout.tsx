@@ -4,7 +4,7 @@ import { getServerT } from '@/lib/i18n-server'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Admin | Tibia Services',
+  title: 'Admin',
   robots: {
     index: false,
     follow: false,

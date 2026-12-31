@@ -44,6 +44,8 @@ export const translations = {
     browse_title: 'Buscar Serviceiros',
     browse_empty: 'Nenhum serviceiro encontrado com esses filtros.',
     browse_empty_desc: 'Tente ampliar a busca ou limpar os filtros para ver mais opções disponíveis.',
+    browse_catalog_empty: 'Nenhum serviceiro disponível no momento.',
+    browse_catalog_empty_desc: 'Os perfis aparecem aqui quando serviceiros se cadastram. Para oferecer seus serviços, crie uma conta de serviceiro.',
     browse_registered_only: 'Somente verificados',
     browse_result_count_singular: 'resultado',
     browse_result_count_plural: 'resultados',
@@ -235,7 +237,17 @@ export const translations = {
     home_cta_requests: 'Quero trabalhar',
     home_cta_register_secondary: 'Criar Conta',
     home_trust_verified_title: 'Personagem verificado',
-    home_trust_verified_desc: 'Validação com TibiaData antes do badge Registrado.',
+    home_trust_verified_desc: 'Um código no comentário do personagem, conferido no TibiaData, mostra quem é o dono.',
+
+    // Footer
+    footer_not_affiliated: 'Não afiliado à CipSoft GmbH.',
+    footer_trademark: 'Tibia é marca registrada da CipSoft GmbH. Todos os nomes de vocação e itens pertencem aos seus respectivos donos.',
+    footer_terms: 'Termos de Uso',
+    footer_privacy: 'Privacidade',
+
+    // Register: email confirmation is required in production
+    register_check_email: 'Enviamos um link de confirmação para o seu email. Abra o link para ativar a conta e depois entre.',
+
     home_trust_payment_title: 'Pagamento confirmado em dupla',
     home_trust_payment_desc: 'Cliente e serviceiro marcam envio e recebimento de TC.',
     home_trust_reviews_title: 'Avaliações reais',
@@ -258,6 +270,7 @@ export const translations = {
     requests_offer_loading: 'Enviando...',
     requests_offer_error: 'Erro ao enviar proposta.',
     requests_offer_unavailable: 'Propostas temporariamente indisponíveis.',
+    requests_offers_notice: 'Por enquanto, os pedidos não recebem propostas pelo site. Para contratar, use Buscar. Para trabalhar, crie uma conta de serviceiro e preencha seu perfil.',
     requests_login_prompt: 'Entre como serviceiro para oferecer',
     requests_filter_type: 'Tipo de serviço',
     requests_filter_time: 'Disponibilidade',
@@ -494,6 +507,8 @@ export const translations = {
     browse_title: 'Browse Serviceiros',
     browse_empty: 'No serviceiros found with these filters.',
     browse_empty_desc: 'Try broadening the search or clearing filters to see more available options.',
+    browse_catalog_empty: 'No serviceiros available right now.',
+    browse_catalog_empty_desc: 'Profiles appear here when serviceiros sign up. To offer your services, create a serviceiro account.',
     browse_registered_only: 'Verified only',
     browse_result_count_singular: 'result',
     browse_result_count_plural: 'results',
@@ -667,7 +682,17 @@ export const translations = {
     home_cta_requests: 'I want to work',
     home_cta_register_secondary: 'Create Account',
     home_trust_verified_title: 'Verified character',
-    home_trust_verified_desc: 'TibiaData validation before the Registered badge appears.',
+    home_trust_verified_desc: 'A code in the character comment, checked on TibiaData, shows who owns it.',
+
+    // Footer
+    footer_not_affiliated: 'Not affiliated with CipSoft GmbH.',
+    footer_trademark: 'Tibia is a registered trademark of CipSoft GmbH. All vocation and item names belong to their respective owners.',
+    footer_terms: 'Terms of Use',
+    footer_privacy: 'Privacy',
+
+    // Register: email confirmation is required in production
+    register_check_email: 'We sent a confirmation link to your email. Open it to activate your account, then log in.',
+
     home_trust_payment_title: 'Dual payment confirmation',
     home_trust_payment_desc: 'Customer and serviceiro both confirm sent and received TC.',
     home_trust_reviews_title: 'Real reviews',
@@ -690,6 +715,7 @@ export const translations = {
     requests_offer_loading: 'Sending...',
     requests_offer_error: 'Error sending offer.',
     requests_offer_unavailable: 'Offers are temporarily unavailable.',
+    requests_offers_notice: 'For now, requests cannot receive offers through the site. To hire, use Browse. To work, create a serviceiro account and fill in your profile.',
     requests_login_prompt: 'Log in as a serviceiro to offer',
     requests_filter_type: 'Service type',
     requests_filter_time: 'Availability',
@@ -926,6 +952,8 @@ export const translations = {
     browse_title: 'Buscar Serviceiros',
     browse_empty: 'No se encontraron serviceiros con estos filtros.',
     browse_empty_desc: 'Prueba ampliar la búsqueda o limpiar los filtros para ver más opciones disponibles.',
+    browse_catalog_empty: 'No hay serviceiros disponibles en este momento.',
+    browse_catalog_empty_desc: 'Los perfiles aparecen aquí cuando los serviceiros se registran. Para ofrecer tus servicios, crea una cuenta de serviceiro.',
     browse_registered_only: 'Solo verificados',
     browse_result_count_singular: 'resultado',
     browse_result_count_plural: 'resultados',
@@ -1099,7 +1127,17 @@ export const translations = {
     home_cta_requests: 'Quiero trabajar',
     home_cta_register_secondary: 'Crear Cuenta',
     home_trust_verified_title: 'Personaje verificado',
-    home_trust_verified_desc: 'Validación con TibiaData antes del badge Registrado.',
+    home_trust_verified_desc: 'Un código en el comentario del personaje, comprobado en TibiaData, muestra quién es el dueño.',
+
+    // Footer
+    footer_not_affiliated: 'No afiliado a CipSoft GmbH.',
+    footer_trademark: 'Tibia es una marca registrada de CipSoft GmbH. Todos los nombres de vocaciones y objetos pertenecen a sus respectivos dueños.',
+    footer_terms: 'Términos de Uso',
+    footer_privacy: 'Privacidad',
+
+    // Register: email confirmation is required in production
+    register_check_email: 'Enviamos un enlace de confirmación a tu email. Ábrelo para activar la cuenta y después inicia sesión.',
+
     home_trust_payment_title: 'Pago confirmado por ambos',
     home_trust_payment_desc: 'Cliente y serviceiro marcan TC enviado y recibido.',
     home_trust_reviews_title: 'Reseñas reales',
@@ -1122,6 +1160,7 @@ export const translations = {
     requests_offer_loading: 'Enviando...',
     requests_offer_error: 'Error al enviar propuesta.',
     requests_offer_unavailable: 'Las propuestas no están disponibles temporalmente.',
+    requests_offers_notice: 'Por ahora, los pedidos no reciben propuestas en el sitio. Para contratar, usa Buscar. Para trabajar, crea una cuenta de serviceiro y completa tu perfil.',
     requests_login_prompt: 'Inicia sesión como serviceiro para ofrecer',
     requests_filter_type: 'Tipo de servicio',
     requests_filter_time: 'Disponibilidad',

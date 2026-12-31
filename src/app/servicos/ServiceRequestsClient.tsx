@@ -5,6 +5,7 @@ import { useLanguage } from '@/lib/language-context'
 import { ServiceRequestCard } from '@/components/servicerequest/ServiceRequestCard'
 import { EmptyState } from '@/components/ui/EmptyState'
 import { HuntIcon } from '@/components/ui/icons'
+import { SERVICE_REQUEST_APPLICATIONS_ENABLED } from '@/lib/feature-availability'
 import type { ServiceRequest } from '@/lib/types'
 import { ServiceRequestFilters, DEFAULT_REQUEST_FILTERS, type RequestFilters } from '@/components/servicerequest/ServiceRequestFilters'
 
@@ -65,6 +66,12 @@ export function ServiceRequestsClient({ requests, isServiceiro, isCustomer, isLo
         )}
       </div>
 
+      {!SERVICE_REQUEST_APPLICATIONS_ENABLED && (
+        <p className="mb-6 rounded-md border border-gold/30 bg-gold/10 px-4 py-3 text-sm text-text-primary">
+          {t('requests_offers_notice')}
+        </p>
+      )}
+
       {/* Mobile filter toggle */}
       <button
         className="md:hidden mb-4 flex items-center gap-2 text-sm text-text-muted border border-border rounded-md px-4 py-2 hover:border-gold/50 transition-colors"
@@ -73,7 +80,7 @@ export function ServiceRequestsClient({ requests, isServiceiro, isCustomer, isLo
         ⚙ {t('browse_filters_btn')} {filtersOpen ? '▲' : '▼'}
       </button>
 
-      <div className="flex gap-8">
+      <div className="flex flex-col gap-8 md:flex-row">
         {/* Filters sidebar */}
         <div className={`${filtersOpen ? 'block' : 'hidden'} md:block w-full md:w-64 shrink-0`}>
           <ServiceRequestFilters filters={filters} onChange={setFilters} />

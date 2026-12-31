@@ -4,7 +4,7 @@ import type { Metadata } from 'next'
 import type { ServiceRequest } from '@/lib/types'
 
 export const metadata: Metadata = {
-  title: 'Pedidos de Serviço | Tibia Services',
+  title: 'Pedidos de Serviço',
   description: 'Veja pedidos abertos de clientes e encontre oportunidades de serviço no Tibia.',
 }
 

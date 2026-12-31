@@ -4,7 +4,7 @@ import { DashboardClient } from './DashboardClient'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Dashboard | Tibia Services',
+  title: 'Dashboard',
   robots: {
     index: false,
     follow: false,
