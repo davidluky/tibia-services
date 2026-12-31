@@ -27,7 +27,7 @@ export default function PrivacidadePage() {
 
         <section>
           <h2 className="text-lg font-semibold text-text-primary mb-2">4. Seus Direitos (LGPD)</h2>
-          <p className="text-sm leading-relaxed">De acordo com a Lei Geral de Proteção de Dados (LGPD), você tem direito a: acessar seus dados, corrigir dados incorretos, solicitar a exclusão de sua conta e dados, e revogar seu consentimento. Para exercer esses direitos, entre em contato conosco.</p>
+          <p className="text-sm leading-relaxed">De acordo com a Lei Geral de Proteção de Dados (LGPD), você tem direito a: acessar seus dados, corrigir dados incorretos, solicitar a exclusão de sua conta e dados, e revogar seu consentimento. Para exercer esses direitos, escreva para <a href="mailto:davidluky@live.com" className="text-gold hover:underline">davidluky@live.com</a>.</p>
         </section>
 
         <section>
